@@ -21,19 +21,24 @@ errors. *(Private repo.)*
 
 #### Job Search Coaching Kit
 
-Three tools I give my job-search coaching clients, one for each part of the hunt:
+Four tools I give my job-search coaching clients, one for each part of the hunt:
 
 | | Tool | What it does |
 |---|---|---|
 | 1 | **[JobSnipe](https://github.com/peterselj/jobsnipe)** | Checks your target companies' job boards every hour and emails you the moment a role that fits goes up, so you're one of the first applicants. [Try the demo](https://peterselj.github.io/jobsnipe/?demo) |
 | 2 | **[JobBoard](https://github.com/peterselj/JobBoard)** | A referral-first CRM that runs the search like a sales pipeline: each opportunity gets a realistic offer probability, so you see your *expected offers* and what to do today. Your data stays private in your browser. [Live app](https://peterselj.github.io/JobBoard/) |
 | 3 | **[ResumeMachine](https://github.com/peterselj/resumemachine)** | Tailors your resume to any job posting using the AI assistant you already have (Claude, ChatGPT or Gemini). Nothing to install. [Set it up](https://peterselj.github.io/resumemachine/) |
+| 4 | **[Case Study Machine](https://github.com/peterselj/casestudymachine)** | Paste a product management case study prompt and its data, and get back a deck to present (Google Slides or `.pptx`) plus prep notes on the calls that were made, the weak spots, and the questions you're likely to be asked. [Try it](https://peterselj.github.io/casestudymachine/) |
 
 #### Also built
 
 **[DraftBoard](https://github.com/peterselj/DraftBoard)** — a live fantasy-auction decision tool that
 separates intrinsic player value from market pricing, then adjusts recommendations for budget
 inflation and positional scarcity as a draft unfolds. [Live demo](https://peterselj.github.io/DraftBoard/)
+
+**[Showdown 2000 card values](https://github.com/peterselj/showdown2000analysis)** — values every
+showdown2000.fun card from real games: how many teams use it, its stats pooled across every team that
+played it, runs added per game, and bargains vs points. [Live page](https://peterselj.github.io/showdown2000analysis/)
 
 **[Party Invite](https://github.com/peterselj/invite)** — a bespoke Mad Libs–style RSVP for the same
 big, dumb birthday party I've thrown every year for a decade. Used to run it on Typeform until their
