@@ -14,6 +14,11 @@ when everyone's done (or at midnight), and the day's standings post themselves t
 Includes a timer-free "helper mode" so everyone in the family can play. No backend, no build step, no
 dependencies. [Play it](https://peterselj.github.io/dailyscatter/)
 
+**[Showdown 2000 card values](https://github.com/peterselj/showdown2000analysis)** — the card guide the
+showdown2000.fun community uses: 1,904 cards valued from real games across 1,261 teams, showing who uses
+each card, what it did, runs added per game, and which cards are bargains for their points. Under the
+hood, a tested game engine turns pooled game stats into run values. [See the results](https://peterselj.github.io/showdown2000analysis/)
+
 **Contest Bot** — the Discord bot that runs the community around Doodle Board, our VR whiteboarding app.
 Moderators approve player art with an emoji reaction and the bot cross-posts it into the monthly contest
 forums, credits the player, catches duplicate uploads, and gives the team ban tools and alerts for app
@@ -35,10 +40,6 @@ Four tools I give my job-search coaching clients, one for each part of the hunt:
 **[DraftBoard](https://github.com/peterselj/DraftBoard)** — a live fantasy-auction decision tool that
 separates intrinsic player value from market pricing, then adjusts recommendations for budget
 inflation and positional scarcity as a draft unfolds. [Live demo](https://peterselj.github.io/DraftBoard/)
-
-**[Showdown 2000 card values](https://github.com/peterselj/showdown2000analysis)** — values every
-showdown2000.fun card from real games: how many teams use it, its stats pooled across every team that
-played it, runs added per game, and bargains vs points. [Live page](https://peterselj.github.io/showdown2000analysis/)
 
 **[Party Invite](https://github.com/peterselj/invite)** — a bespoke Mad Libs–style RSVP for the same
 big, dumb birthday party I've thrown every year for a decade. Used to run it on Typeform until their
