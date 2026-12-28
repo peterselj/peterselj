@@ -2,8 +2,6 @@
 
 Designed by Maui (VR) | Mutual Friend Productions (theatre) | [joshpetersel.com](https://joshpetersel.com) (everything else)
 
-[LinkedIn](https://www.linkedin.com/in/joshpetersel/) · [joshpetersel.com](https://joshpetersel.com)
-
 ---
 
 #### Now playing
